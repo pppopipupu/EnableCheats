@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.3-GTNH",
+  "package": "com.pppopipupu.enablecheats.mixin",
+  "refmap": "mixins.enablecheats.refmap.json",
+  "target": "@env(DEFAULT)",
+  "client": [
+  ],
+  "mixins": [
+    "WorldInfoAccessor"
+
+  ],
+  "compatibilityLevel": "JAVA_8"
+}

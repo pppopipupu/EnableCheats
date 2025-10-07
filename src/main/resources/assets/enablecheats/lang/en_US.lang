@@ -1,0 +1,4 @@
+btn.enablecheats.cheats.enabled=Cheats: ON
+btn.enablecheats.cheats.disabled=Cheats: OFF
+msg.enablecheats.cheats.enabled=Cheats are now §aenabled
+msg.enablecheats.cheats.disabled=Cheats are now §cdisabled

@@ -1,0 +1,4 @@
+btn.enablecheats.cheats.enabled=作弊模式：开启
+btn.enablecheats.cheats.disabled=作弊模式：关闭
+msg.enablecheats.cheats.enabled=作弊模式已§a启用
+msg.enablecheats.cheats.disabled=作弊模式已§c禁用
